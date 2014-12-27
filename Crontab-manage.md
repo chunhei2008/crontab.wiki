@@ -8,6 +8,15 @@
        
 使用web api的方式提供任务的添加、删除、查看、运行状态、暂停、恢复、重新加载配置、日志查看等功能，清晰的任务执行日志和工具的系统日志便于问题查找和任务监控。
 
+## 使用方法：
+
+* ./crontab -h
+* Usage of ./crontab:
+* -conf="crontab.conf": crontab config
+* -logs="logs/": log path
+* -port=":8080": web port
+
+
 ## API：
 
 * /get             获取当前设置的任务列表  json
